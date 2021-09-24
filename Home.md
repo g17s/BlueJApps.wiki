@@ -1,8 +1,8 @@
 # Student Name: Home Page 
 ## Student ID: 100166563
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## Course: {Student Course}
-A paragraph of your interests in computing and why you enrolled in your course
+## Course: Software Digital Technology Solutions
+I am on this course alongside my apprenticiship so that I can develop my skills of software engineering which can be used in my workplace
 ## CO452 Lesson : Friday 10AM Andrew
 1. [App21-01-Enrollments]()   
 2. [App21-02-Grades]()   
