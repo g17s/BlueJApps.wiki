@@ -43,7 +43,6 @@ Marks are always whole numbers and they can be converted into grades using the f
 2. Print out an enrolment list for a course.
 
 ## Design
-*To be replaced by the student*
 
 ![Class Diagram](https://github.com/g17s/BlueJApps/blob/master/app212-grades/Imgages/Screenshot%202021-11-11%20204708.png)
 
