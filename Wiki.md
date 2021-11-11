@@ -84,18 +84,14 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>To be added by the student</em>
-
 [Testing Stage 1](https://github.com/g17s/BlueJApps/blob/master/app212-grades/tests/TestRequirements1)  
 [Testing Stage 2](https://github.com/g17s/BlueJApps/blob/master/app212-grades/tests/TestRequirements2)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Being able to store more modules per course
+2. Being able to store more courses per student
+3. Being able to get a percentage of grades individually
+4. Being able to get a percentage of marks as a whole
+5. Long process to add modules and courses and enroling
