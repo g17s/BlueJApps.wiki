@@ -86,7 +86,7 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-https://github.com/g17s/BlueJApps/blob/master/app212-grades/tests/TestRequirements1()     
+[Testing Stage 1](https://github.com/g17s/BlueJApps/blob/master/app212-grades/tests/TestRequirements1)  
 [Link to the Terminal Window Tests Stage 2]()
 
 ## Evaluation
