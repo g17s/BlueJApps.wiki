@@ -21,8 +21,6 @@ The game prototype must include the following new features:-
 4. An increased set of recognised commands such as 'drink energy drink' and 'get changed'
 5. A clear single objective with a way of winning the game, and losing the game.
 
-Students can work in teams of 2 for this application.
-
 ## Zuul Locations (10 Marks)
 ![Zuul Starting Locations](https://github.com/g17s/BlueJApps/blob/master/app216-zuul/images/Game%20Map.png)
 
@@ -33,14 +31,11 @@ Students can work in teams of 2 for this application.
 ![Use Case Diagram](https://github.com/g17s/BlueJApps/blob/master/app216-zuul/images/Screenshot%202022-01-28%20130400.png)  
 
 ### UML Class Diagram (20 marks for 10 classes)
-*The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods* 
 
 The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
 
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
-
-*The student should include a more detailed Class Diagram *
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
@@ -51,21 +46,12 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 
-*To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
-These walkthroughs should include*
-
-1. Going into each of the rooms
-2. Winning the game
-3. Loosing the game
-4. Picking up each item
-5. Using each item
-6. Using each command word
-7. Updating the player status and score
-   
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
-
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
 
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. Add more rooms so that the player has to explore more
+2. Add more objectives to complete before going to the pitch
+3. Add a probability of wining the game based on what has been picked up and consumed
+4. Give a selection of drinks and boots based on prices giving the character different power-ups
+5. Give the character the choice of kit customisation
