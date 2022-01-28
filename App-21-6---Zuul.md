@@ -1,16 +1,13 @@
 # App21-06: Zuul Game - Console Application
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
-## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*     
+## Description (10 Marks)  
 
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
-  
-* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)     
-* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)      
-* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://grack.com/demos/adventure/)
+The name of my game is 'Football Match', the aim of the game is to arriive at the sports center and prepare for the match in time for kick-off, the player will need to buy items when they get to the center such as a sports drink and a football, they will also need to find the changing rooms and get changed into the football kit in time for kick-off.
+
+The game can be won by collecting all of the items and get to the pitch before a specifiic time, however the game will be lost if the player cant be ready and on the pitch in time.
+
+The map will be designed to require going to different ends of the map to discover and find items needed to win.
 
 ## User Requirements (10 Marks)
 *The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
