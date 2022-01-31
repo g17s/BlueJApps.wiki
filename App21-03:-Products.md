@@ -62,7 +62,7 @@ Test stage 2 of your app by:-
 5. Buying different quantities (1-10) of 10 products
 6. Selling different quantities (1-10) of 10 products
 7. Remove a product
-8. List all products that start with a phrase (e.g. "Samsung")
+8. List all products that start with a phrase (e.g. "FIFA")
 9. List all products whose stock levels are below a set level
 
 <em>To be added by the student</em>
@@ -73,10 +73,8 @@ Test stage 2 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Automatically restock all stock by same amount
+2. Recommend games based on similar games
+3. If there are games from the same franchise then dont restock the older game (e.g dont restock FIFA 21 when FIFA 22 is added to the stocklist)
+4. Remove games from the stocklist when they reach 0 if they haven't been in the last 10 restocks
+5. Improve the GUI to show more information about the game
