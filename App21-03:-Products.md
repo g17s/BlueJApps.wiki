@@ -49,9 +49,7 @@ Test your app by:-
 11. Print the details of the stock list
 
 *to be replaced by the student*
-![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
-
-*this image should be replaced by a screen shot taken by the student*
+![Product Tests](https://github.com/g17s/BlueJApps/blob/master/app213-products/tests/Screenshot%202022-01-31%20111325.png)
 
 ### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
